@@ -39,7 +39,7 @@ Without them, the pack still works, but all changes are always enabled.
 
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 1.21.9 - 26.4 | [v3.1.0](https://modrinth.com/resourcepack/classics-tweaks/version/v3.1.0) |
+| 1.21.9 - 26.4.1 | [v3.1.0](https://modrinth.com/resourcepack/classics-tweaks/version/v3.1.0) |
 
 For Minecraft versions older than 1.21.9, use the standalone packs, which have builds going further back: [Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks/versions), [Dye Tweaks](https://modrinth.com/resourcepack/classics-dye-tweaks/versions), [Lantern Tweaks](https://modrinth.com/resourcepack/classics-lantern-tweaks/versions) & [Zisteau Pigmen](https://modrinth.com/resourcepack/zisteau-pigmen/versions).
 
